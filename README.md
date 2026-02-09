@@ -1,0 +1,1 @@
+# estudos-logica-Este-reposit-rio-guardar-meus-exerc-cios-de-l-gica-em-Portugol-.
